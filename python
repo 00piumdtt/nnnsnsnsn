@@ -1,0 +1,22 @@
+# Program to arrange three numbers in ascending order
+
+# Taking input from user
+x = int(input("Enter value for x: "))
+y = int(input("Enter value for y: "))
+z = int(input("Enter value for z: "))
+
+# Sorting the values in ascending order
+if x > y:
+    x, y = y, x
+
+if x > z:
+    x, z = z, x
+
+if y > z:
+    y, z = z, y
+
+# Printing updated values
+print("\nValues in ascending order:")
+print("x =", x)
+print("y =", y)
+print("z =", z)
